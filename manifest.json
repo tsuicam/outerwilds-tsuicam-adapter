@@ -1,0 +1,9 @@
+{
+  "filename": "TsuicamOuterWilds.dll",
+  "author": "tsuicam",
+  "name": "tsuicam Outer Wilds",
+  "uniqueName": "tsuicam.TsuicamOuterWilds",
+  "version": "1.0.0",
+  "owmlVersion": "2.16.3",
+  "dependencies": [ "Raicuparta.NomaiVR" ]
+}
